@@ -18,7 +18,7 @@ Ingeniero Informático por la Universidad de Córdoba, especializado en desarrol
 **Proyectos destacados**
 
 - **[Fruit Box Traceability System](https://github.com/ismaeloficial/Fruit-Box-Traceability)**: mi Trabajo Fin de Grado (10/10, Universidad de Córdoba). Sistema embebido de trazabilidad de cajas de fruta con RFID de 125 kHz y QR redundante sobre ESP32, MQTT, backend FastAPI y PostgreSQL (Supabase).
-- **[Venatus](https://venatus.hoid.es/)**: aplicación de gestión de cotos de caza que desarrollé de principio a fin en CyberCórdoba (Python/FastAPI, React, Firebird, LoRa/BLE, geolocalización con geocercado). El código es privado y propiedad de la empresa; el enlace solo muestra la pantalla de acceso.
+- **[Venatus](https://venatus.hoid.es/)**: mi aplicación de gestión de cotos de caza, que desarrollé de principio a fin y empecé durante mis prácticas en CyberCórdoba (Python/FastAPI, React, Firebird, LoRa/BLE, geolocalización con geocercado). El código es privado; el enlace solo muestra la pantalla de acceso.
 
 **Contacto:** [LinkedIn](https://www.linkedin.com/in/ismaeloficial) · [ismaelarco.oficial@gmail.com](mailto:ismaelarco.oficial@gmail.com)
 
@@ -56,7 +56,7 @@ Computer Engineer (University of Córdoba) specialising in full-stack developmen
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://venatus.hoid.es/">Venatus</a></h3>
-      <p>Hunting-estate management application I built end to end at CyberCórdoba, combining LoRa/BLE devices with geolocation and geofencing.</p>
+      <p>My own hunting-estate management application, built end to end and started during my internship at CyberCórdoba, combining LoRa/BLE devices with geolocation and geofencing.</p>
       <p>
         <img alt="Python" src="https://img.shields.io/badge/Python-1C1C1C?style=flat-square">
         <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-1C1C1C?style=flat-square">
@@ -66,7 +66,7 @@ Computer Engineer (University of Córdoba) specialising in full-stack developmen
         <img alt="BLE" src="https://img.shields.io/badge/BLE-1C1C1C?style=flat-square">
         <img alt="Geofencing" src="https://img.shields.io/badge/Geofencing-1C1C1C?style=flat-square">
       </p>
-      <p><a href="https://venatus.hoid.es/">venatus.hoid.es</a>: login screen only. The code is private and owned by the company.</p>
+      <p><a href="https://venatus.hoid.es/">venatus.hoid.es</a>: login screen only. The code is private.</p>
     </td>
   </tr>
 </table>
