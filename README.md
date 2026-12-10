@@ -28,6 +28,8 @@ Mi web, con todos los proyectos explicados y el CV: **[iarg.dev](https://iarg.de
 
 **Contacto:** [iarg.dev](https://iarg.dev) · [LinkedIn](https://www.linkedin.com/in/ismaeloficial) · [ismaelarco.oficial@gmail.com](mailto:ismaelarco.oficial@gmail.com)
 
+<sub>© 2026 Ismael Arco González. Todos los derechos reservados. El logo IAG me identifica a mí y a mi trabajo: no lo uses sin mi permiso.</sub>
+
 </details>
 
 Computer Engineer (University of Córdoba) specialising in full-stack development. I have real production experience across the backend (Python/FastAPI), the frontend (React) and IoT hardware integration, and I am comfortable both in software-only environments and in projects with an embedded hardware component.
@@ -113,3 +115,5 @@ My website, with every project explained and my CV: **[iarg.dev/en](https://iarg
 - Website: [iarg.dev/en](https://iarg.dev/en)
 - LinkedIn: [linkedin.com/in/ismaeloficial](https://www.linkedin.com/in/ismaeloficial)
 - Email: [ismaelarco.oficial@gmail.com](mailto:ismaelarco.oficial@gmail.com)
+
+<sub>© 2026 Ismael Arco González. All rights reserved. The IAG logo identifies me and my work: please do not use it without my permission.</sub>
